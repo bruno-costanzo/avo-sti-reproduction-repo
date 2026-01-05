@@ -66,4 +66,4 @@ group :test do
 end
 gem "avo", ">= 3.17"
 
-gem "noticed", "~> 2.9"
+gem "noticed", "~> 3.0"
